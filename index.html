@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Web Pages with JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Interactive Web Pages Assignment</h1>
+
+  <!-- Part 1: Event Handling -->
+  <button id="toggleMessageBtn">Click Me!</button>
+  <p id="message" style="display: none;">You clicked the button!</p>
+
+  <!-- Part 2: Interactive Elements -->
+  <section>
+    <h2>Light/Dark Mode</h2>
+    <button id="themeToggle">Toggle Theme</button>
+  </section>
+
+  <section>
+    <h2>Counter Game</h2>
+    <button id="counterBtn">Increase Count</button>
+    <p>Count: <span id="count">0</span></p>
+  </section>
+
+  <!-- Part 3: Form Validation -->
+  <h2>Sign Up Form</h2>
+  <form id="signupForm">
+    <label>Name: <input type="text" id="name"></label><br>
+    <label>Email: <input type="email" id="email"></label><br>
+    <label>Password: <input type="password" id="password"></label><br>
+    <button type="submit">Submit</button>
+  </form>
+  <p id="formFeedback"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
